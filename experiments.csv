@@ -1,0 +1,13 @@
+Experiment_ID,Intensity,Filter,Segmentation,Morphology,Kernel,Separation,MAE,RMSE,Total_Time
+E01,original,none,otsu,none,3,components,8.0,8.831761,0.274572
+E02,contrast_stretch,none,otsu,none,3,components,5.1,5.486347,0.508042
+E03,equalize,none,otsu,none,3,components,944.1,955.85433,4.828083
+E04,clahe,none,otsu,none,3,components,4.3,5.375872,0.54984
+E05,original,gaussian3,otsu,none,3,components,8.7,9.343447,0.383562
+E06,original,gaussian5,otsu,none,3,components,9.0,9.664368,0.37022
+E07,original,median3,otsu,none,3,components,6.9,7.726578,0.391116
+E08,original,none,fixed,none,3,components,20.0,20.049938,0.248255
+E09,original,none,adaptive,none,3,components,40.7,44.448847,1.139668
+E10,original,none,otsu,opening,3,components,8.6,9.929753,0.229377
+E11,original,none,otsu,open_close,5,components,7.0,8.160882,0.251329
+E12,clahe,gaussian3,otsu,open_close,3,watershed,43.0,43.621096,3.320943
