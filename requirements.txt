@@ -1,0 +1,9 @@
+# Versions available in the file-preparation runtime; the original notebook uses pip installs without version pins.
+numpy==2.3.5
+pandas==2.2.3
+opencv-python-headless==4.13.0.92
+matplotlib==3.10.8
+scipy==1.17.0
+scikit-image==0.26.0
+tifffile==2026.5.15
+imagecodecs  # Version was not available in the preparation runtime; install the latest compatible release.
