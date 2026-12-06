@@ -1,0 +1,4 @@
+Pipeline,Validation_MAE,Validation_RMSE,Average_Time,Selection
+Pipeline_A,7.0,8.843076,0.02721,SELECTED
+Pipeline_B,46.6,46.67119,0.308551,
+Pipeline_C,781.0,781.451854,0.393197,
