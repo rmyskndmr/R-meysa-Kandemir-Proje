@@ -1,0 +1,14 @@
+{
+    "selected_pipeline": "Pipeline_A",
+    "config": {
+        "intensity": "original",
+        "filter": "none",
+        "segmentation": "otsu",
+        "morphology": "none",
+        "kernel_size": 3,
+        "min_area": 30,
+        "separation": "components",
+        "min_distance": 7
+    },
+    "seed": 11031
+}
